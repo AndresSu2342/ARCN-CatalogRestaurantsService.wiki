@@ -10,6 +10,19 @@ Como usuario, quiero poder navegar por una lista de restaurantes cercanos, ver s
 - Juan David Martínez Méndez [(Fataltester)](https://github.com/Fataltester)
 - Santiago Gualdrón Rincón [(Waldron63)](https://github.com/Waldron63)
 
+## Navegación (Wiki)
+- [Visión y Alcance](./Visión-y-Alcance)
+- [Arquitectura General (C4)](./Arquitectura-General)
+- [Repositorios y Setup](./Repositorios-y-Setup)
+- [SDD (Software Design Document)](./SDD)
+- [DDD](./DDD)
+- [Clean Architecture](./Clean-Architecture)
+- [API Contracts](./API-Contracts)
+- [Datos Mongo](./Datos-Mongo)
+- [Software Craftsmanship](./Craftsmanship)
+- [DevOps](./DevOps)
+- [Runbook](./Runbook)
+
 ## Repositorios
 - **Frontend (React):** [Enigmus12/ARCN_Front](https://github.com/Enigmus12/ARCN_Front)
 - **Backend – Servicio Catálogo (Spring Boot):** [AndresSu2342/ARCN-CatalogRestaurantsService](https://github.com/AndresSu2342/ARCN-CatalogRestaurantsService)
@@ -51,4 +64,3 @@ flowchart LR
 - **Clean Architecture:** separación por capas (dominio / aplicación / infraestructura / interfaces), independencia de frameworks.
 - **Software Craftsmanship:** énfasis en calidad: pruebas, legibilidad, refactor continuo, estándares de PR y definición de “Done”.
 - **DevOps:** automatización y operación: contenedorización, pipelines, ambientes, configuración por variables, y observabilidad básica.
-
